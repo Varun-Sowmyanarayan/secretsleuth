@@ -1,0 +1,5 @@
+venv/
+practice_folder/
+report.txt
+.DS_Store
+__pycache__/
